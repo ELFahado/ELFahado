@@ -10,7 +10,7 @@ I like working close to the hardware: bare-metal C at register level, and design
 | Project | What it is | Tech |
 |---|---|---|
 | [MyOS](https://github.com/ELFahado/MyOS) | Hobby x86 operating system written from scratch: boots via GRUB on QEMU and real hardware, own drivers, interrupts, multitasking and a windowed GUI | C, x86 assembly, Make, QEMU |
-| MP3/FM player PCB | 4-layer board with FM receiver, MP3 module and USB-C charging, prepared for JLCPCB SMT assembly | KiCad, ATmega328P |
+| [MP3/FM player PCB](https://github.com/ELFahado/MP3FM-player) | 4-layer board with FM receiver, MP3 module and USB-C charging, prepared for JLCPCB SMT assembly | KiCad, ATmega328P |
 | Environmental monitor badge | Wi-Fi sensor badge on a custom PCB: BME280, OLED, push notifications | Raspberry Pi Pico 2 W, C |
 | ZVS induction heater | Mazzilli ZVS driver, ~150 W at 12 V (in progress) | KiCad, power electronics |
 
